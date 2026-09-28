@@ -112,7 +112,7 @@ Console.WriteLine(string.Join(", ", Enumerable.Range(0, 3).Select(_ => mc[random
 // Mcnees, Mcrorie, Mccraight
 ```
 
-Some cuts to start from. 652 female and 251 male first names have four letters or fewer. 331 first names are on both the male and the female list. The longest last name is `Hollingsworth`, the longest place name `Chesapeake Ranch Estates-Drum Point`. The lists are in Census order, most frequent first, so `LastNames.Take(500)` is the common surnames.
+Some cuts to start from. 652 female and 251 male first names have four letters or fewer. 331 first names are on both the male and the female list. No last name is longer than 13 letters: 250 have exactly 13, `Hollingsworth` among them, and some of those look cut off at that length (`Christopherso`). The longest place names have 35 characters: `Chesapeake Ranch Estates-Drum Point` and `Leisure Village West-Pine Lake Park`. The lists are in Census order, most frequent first, so `LastNames.Take(500)` is the common surnames.
 
 Copy a list before changing it. The properties return the library's own arrays typed as `IReadOnlyList<string>`; a cast to `string[]` followed by a write changes the names every generator in the process draws from.
 

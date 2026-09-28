@@ -95,7 +95,7 @@ using RandomNameGeneratorLibrary;
 Console.WriteLine(new PersonNameGenerator().GenerateRandomFirstAndLastName());
 ```
 
-```
+```sh
 dotnet run names.cs
 ```
 

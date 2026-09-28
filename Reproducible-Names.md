@@ -9,9 +9,9 @@ var a = new PersonNameGenerator(42);
 var b = new PersonNameGenerator(new Random(42));
 var c = new Random(42);
 
-a.GenerateRandomFemaleFirstName();   // Marguerita
-b.GenerateRandomFemaleFirstName();   // Marguerita
-c.GenerateRandomFemaleFirstName();   // Marguerita
+a.GenerateRandomFemaleFirstName();   // "Marguerita"
+b.GenerateRandomFemaleFirstName();   // "Marguerita"
+c.GenerateRandomFemaleFirstName();   // "Marguerita"
 ```
 
 All three draw from `new Random(42)`. The difference is who owns the `Random`. `a` and `b` keep theirs for the next call. `c` is yours, so you can hand it to other generators or roll your own dice with it between calls.

@@ -1,5 +1,3 @@
-# Reproducible names
-
 A seeded generator gives the same names every time, on every operating system and on every .NET runtime. This page says what that guarantee covers.
 
 ## Three ways to seed

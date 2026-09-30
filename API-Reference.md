@@ -1,5 +1,3 @@
-# API reference
-
 Everything public is in the namespace `RandomNameGeneratorLibrary`, in one assembly with no dependencies. This page describes 2.3.0. No public type or member has been renamed or removed since 1.2.2; additions carry the version that introduced them. The same text is in the package's XML documentation, so IntelliSense shows it too.
 
 ## The three generators

@@ -1,5 +1,3 @@
-# Recipes
-
 Working patterns, each with the output it gives. Where a seed is shown the output is exact, on every runtime; without one, it is an example.
 
 ## Seeded test data

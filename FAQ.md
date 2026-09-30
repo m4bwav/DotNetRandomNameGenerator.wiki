@@ -1,5 +1,3 @@
-# FAQ
-
 ## Every generator gives me the same names
 
 On .NET Framework with a version before 2.1.0, `new PersonNameGenerator()` created its own `new Random()`, seeded from the clock, so generators created in the same tick produced the same sequence (issue #7). Upgrade to 2.1.0 or later: default generators now share `Random.Shared` on .NET 6 and later and take distinct seeds from a process-wide source everywhere else. On any version, creating one generator and reusing it also avoids the problem.

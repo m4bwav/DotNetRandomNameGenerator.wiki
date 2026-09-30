@@ -1,5 +1,3 @@
-# Name lists and data sources
-
 Every name comes from a public list embedded in the assembly as a text resource: one entry per line, UTF-8, LF line endings. Nothing is downloaded at run time. Frequencies were stripped, so every entry on a list is equally likely.
 
 ## The lists

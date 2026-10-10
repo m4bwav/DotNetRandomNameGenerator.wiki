@@ -1,1 +1,1 @@
-This wiki describes RandomNameGeneratorLibrary 2.3.0 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/DotNetRandomNameGenerator/issues).
+This wiki describes RandomNameGeneratorLibrary 2.3.0 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/DotNetRandomNameGenerator/issues). On NuGet: [RandomNameGeneratorLibrary](https://www.nuget.org/packages/RandomNameGeneratorLibrary).
